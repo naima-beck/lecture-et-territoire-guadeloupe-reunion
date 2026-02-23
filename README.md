@@ -11,7 +11,7 @@ Le déroulement de ce défi s'est articulé autour de trois journées intenses m
 
 ## Auteurs 
 
-Data analyste : Naïma Beck, 
+Data analyste : Naïma Beck 
 
 Graphiste : Rosana Bidet, Méline Mazuy
 
