@@ -11,11 +11,11 @@ Le déroulement de ce défi s'est articulé autour de trois journées intenses m
 
 ## Auteurs 
 
-Data analyste : - Naïma Beck, 
+Data analyste : Naïma Beck, 
 
-Graphiste : Rosana Bidet, Inès Azouaoui, Méline Mazuy
+Graphiste : Rosana Bidet, Méline Mazuy
 
-Sociologue / Chercheur-Rédacteur : Dilba Han, Gaspard Thomas-Colignon,  Carla Etcheverry, Alexandre Courtas
+Sociologue / Chercheur-Rédacteur : Inès Azouaoui, Dilba Han, Gaspard Thomas-Colignon,  Carla Etcheverry, Alexandre Courtas
 
 Chargées de projet : Romane Hoarau, Maé Mairesse
 
