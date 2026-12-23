@@ -1,28 +1,52 @@
-# Projet data et territoires 2025
+# Accès à la lecture et territoires : Centre-Val de Loire, Guadeloupe, La Réunion
 
 <img width="2000" height="1124" alt="Poster" src="https://github.com/user-attachments/assets/9306e9c0-f844-4239-87a1-d67c8aa33090"/>
 
-## Description
+Projet réalisé en 2025 pour le Challenge Data et Territoires (CY Tech et Sciences Po Saint-Germain-en-Laye).
 
-Ce projet, réalisé dans le cadre du Challenge DATA et Territoires, propose une analyse croisée de l'accès à la lecture entre l'Hexagone et les Outre-mer. Notre étude se concentre spécifiquement sur la comparaison entre la région Centre-Val de Loire et les territoires de la Guadeloupe et de La Réunion. Ce choix géographique nous permet de démontrer que les inégalités d'accès aux infrastructures culturelles ne résultent pas seulement de dynamiques économiques, mais découlent également de logiques historiques et postcoloniales influençant encore aujourd'hui l'aménagement du territoire. L'intérêt majeur de ce travail réside dans l'exploitation de données ouvertes pour visualiser concrètement ces fractures territoriales, notamment la concentration littorale des équipements en Outre-mer face à l'enclavement des zones intérieures.
+## Question
 
-Le déroulement de ce défi s'est articulé autour de trois journées intenses mobilisant des compétences variées, allant de la sociologie à l'analyse de données. Après une phase initiale de tâtonnements pour définir une problématique pertinente parmi la multitude de sujets possibles, l'équipe s'est structurée autour de rôles précis pour traiter la littérature scientifique et les bases de données. Le deuxième jour a marqué un tournant critique du projet, nous obligeant à abandonner une première direction artistique jugée trop originale pour refondre intégralement notre poster vers un format plus institutionnel et rigoureux. Cette dynamique collective nous a finalement permis de produire des datavisualisations complètes et de finaliser notre présentation orale lors de la troisième matinée, transformant les doutes initiaux en une réalisation concrète et documentée.
+Comment expliquer les disparités de politiques de démocratisation de la lecture dans des régions marginalisées ?
 
+## Mon rôle
 
-## Auteurs 
+Seule analyste de données d'une équipe de 10 étudiants (droit, économie, relations internationales), j'ai coordonné la partie data : exploration et nettoyage des données, analyse statistique, visualisations et cartes du poster.
 
-Data analyste : Naïma Beck 
+## Résultats
 
-Graphiste : Rosana Bidet, Méline Mazuy
+| Région | Bibliothèques pour 100 000 habitants |
+|---|---|
+| Centre-Val de Loire | 33 |
+| Guadeloupe | 11 |
+| La Réunion | 9 |
 
-Sociologue / Chercheur-Rédacteur : Inès Azouaoui, Dilba Han, Gaspard Thomas-Colignon,  Carla Etcheverry, Alexandre Courtas
+* Le nombre d'entrées en bibliothèque par habitant diffère significativement entre les régions (test de Kruskal-Wallis, puis test de Dunn).
+* En Outre-mer, les équipements se concentrent sur le littoral, au détriment des zones intérieures.
+* Ces écarts s'expliquent par des facteurs économiques, mais aussi par des logiques historiques et postcoloniales d'aménagement du territoire.
 
-Chargées de projet : Romane Hoarau, Maé Mairesse
+## Méthode
 
-Cy Tech - Sciences-Po Saint-Germain-En-Laye - [2025/2026]
+1. `01_apercu_donnees.Rmd` : exploration et données manquantes
+2. `02_nettoyage.Rmd` : nettoyage et découpage par région
+3. `03_analyse_statistique.Rmd` : tests statistiques
+4. `04_visualisations.Rmd` : graphiques
+5. `05_cartographie.ipynb` : cartes des bibliothèques et des librairies
 
-## License
+## Outils
 
-This project is carried out in an academic setting. The data is provided for educational purposes.
-It is licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
-![License](https://img.shields.io/badge/License-CC%20BY--NC--SA-blue.svg)
+R (dplyr, ggplot2, rstatix, FSA) et Python (pandas, Geopandas, Matplotlib)
+
+## Données
+
+Données ouvertes : base des lieux et équipements culturels et bibliothèques des collectivités territoriales (data.gouv), liste des librairies. Le fichier `offre_culturelle.csv`, utilisé par les notebooks 01 et 02, n'est pas inclus dans le dépôt.
+
+## Équipe
+
+* Data analyste : Naïma Beck
+* Graphistes : Rosana Bidet, Méline Mazuy
+* Sociologues et rédaction : Inès Azouaoui, Dilba Han, Gaspard Thomas-Colignon, Carla Etcheverry, Alexandre Courtas
+* Chargées de projet : Romane Hoarau, Maé Mairesse
+
+## Licence
+
+Projet académique sous licence [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
